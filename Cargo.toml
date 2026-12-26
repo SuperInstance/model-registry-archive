@@ -5,7 +5,7 @@ edition = "2021"
 
 [workspace]
 # This is a standalone crate
-license = "MIT OR Apache-2.0"
+license = "MIT"
 repository = "https://github.com/SuperInstance/model-registry"
 authors = ["SuperInstance Contributors"]
 description = "Version management and downloading system for ML models"
